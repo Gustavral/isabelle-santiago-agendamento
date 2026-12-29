@@ -1,0 +1,6 @@
+services:
+  - type: web
+    name: isabelle-santiago-agendamento
+    env: static
+    buildCommand: ""
+    staticPublishPath: .
